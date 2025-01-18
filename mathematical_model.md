@@ -18,14 +18,14 @@ With all that we selected our objective frequency at 5.775 GHz, which is the cen
 
 | **Parameter**                 | **Value**          | **Description** |
 |--------------------------------|--------------------|----------------|
-| **Substrate Height** ($ h $) | 0.813 mm          | Thickness of the dielectric substrate |
-| **Relative Permittivity** ($ \varepsilon_r $) | 3.38  | Dielectric constant of the substrate |
-| **Desired Impedance** ($ Z $) | 50 Ω   | Desired impedance for the matching strip |
-| **Matching Line Length** ($ L_m $) | 8.3405 mm  | Length of the impedance matching strip |
-| **Feed Line Width** ($ W_f $) | 1.8351 mm  | Width of the feedline |
-| **Feed Line Length** ($ L_f $) | 7.9445 mm  | Length of the feedline |
-| **Centre Frequency** ($ f_r $) | 5.775 GHz   | Operating resonant frequency |
-| **Speed of Light** ($ c_0 $) | 299.792458 m/s | Speed of light in vacuum |
+| **Substrate Height** ($h$) | 0.813 mm          | Thickness of the dielectric substrate |
+| **Relative Permittivity** ($\varepsilon_r$) | 3.38  | Dielectric constant of the substrate |
+| **Desired Impedance** ($Z$) | 50 Ω   | Desired impedance for the matching strip |
+| **Matching Line Length** ($L_m$) | 8.3405 mm  | Length of the impedance matching strip |
+| **Feed Line Width** ($W_f$) | 1.8351 mm  | Width of the feedline |
+| **Feed Line Length** ($L_f$) | 7.9445 mm  | Length of the feedline |
+| **Centre Frequency** ($f_r$) | 5.775 GHz   | Operating resonant frequency |
+| **Speed of Light** ($c_0$) | 299.792458 m/s | Speed of light in vacuum |
 
 
 
@@ -85,7 +85,7 @@ This ensures **minimum reflection** at the feeding point.
 ### 6. Ground Plane Dimensions
 To minimize edge diffraction effects, the ground plane should be at least **twice the size** of the patch, in our case:
 $$
-W_g = 2W, \quad L_g = 3L
+W_g = 2W,\quad L_g = 3L
 $$
 
 
@@ -97,16 +97,16 @@ After all the required calculations, the final dimensions are:
 
 | **Parameter**                 | **Value**          | **Description** |
 |--------------------------------|--------------------|----------------|
-| **Substrate Height** ($ h $) | 0.813 mm          | Thickness of the dielectric substrate |
-| **Relative Permittivity** ($ \varepsilon_r $) | 3.38  | Dielectric constant of the substrate |
-| **Patch Width** ($ W $)      | 17.4531 mm        | Width of the radiating patch |
-| **Patch Length** ($ L $)     | 13.4209 mm        | Length of the radiating patch |
-| **Matching Line Width** ($ W_m $) | 0.3765 mm   | Width of the impedance matching strip |
-| **Matching Line Length** ($ L_m $) | 8.3405 mm  | Length of the impedance matching strip |
-| **Ground Plane Width** ($ W_g $) | 34.9062 mm  | Width of the ground plane|
-| **Ground Plane Length** ($ L_g $) | 40.3629 mm  | Length of the ground plane|
-| **Feed Line Width** ($ W_f $) | 1.8351 mm  | Width of the feedline |
-| **Feed Line Length** ($ L_f $) | 7.9445 mm  | Length of the feedline |
-| **Centre Frequency** ($ f_r $) | 5.775 GHz   | Operating resonant frequency |
-| **Speed of Light** ($ c_0 $) | 299.792458 m/s | Speed of light in vacuum |
+| **Substrate Height** ($h$) | 0.813 mm          | Thickness of the dielectric substrate |
+| **Relative Permittivity** ($\varepsilon_r$) | 3.38  | Dielectric constant of the substrate |
+| **Patch Width** ($W$)      | 17.4531 mm        | Width of the radiating patch |
+| **Patch Length** ($L$)     | 13.4209 mm        | Length of the radiating patch |
+| **Matching Line Width** ($W_m$) | 0.3765 mm   | Width of the impedance matching strip |
+| **Matching Line Length** ($L_m$) | 8.3405 mm  | Length of the impedance matching strip |
+| **Ground Plane Width** ($W_g$) | 34.9062 mm  | Width of the ground plane|
+| **Ground Plane Length** ($L_g$) | 40.3629 mm  | Length of the ground plane|
+| **Feed Line Width** ($W_f$) | 1.8351 mm  | Width of the feedline |
+| **Feed Line Length** ($L_f$) | 7.9445 mm  | Length of the feedline |
+| **Centre Frequency** ($f_r$) | 5.775 GHz   | Operating resonant frequency |
+| **Speed of Light** ($c_0$) | 299.792458 m/s | Speed of light in vacuum |
 
