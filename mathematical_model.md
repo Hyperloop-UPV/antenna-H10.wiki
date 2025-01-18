@@ -40,7 +40,7 @@ $$
 
 ---
 
-### 2. Effective Permittivity (\(\varepsilon_{\text{eff}}\))
+### 2. Effective Permittivity ($\varepsilon_{\text{eff}}$)
 The effective permittivity accounts for the fringing effect at the edges of the patch:
 
 $$
@@ -49,7 +49,7 @@ $$
 
 ---
 
-### 3. Patch Length Extension (\(\Delta L\))
+### 3. Patch Length Extension ($\Delta L$)
 Due to fringing fields, the effective electrical length is slightly longer than the physical length. The extension is given by:
 
 $$
@@ -71,7 +71,7 @@ This determines the final patch length for proper resonance.
 
 ---
 
-### 5. Characteristic Impedance of the matching strip (\(Z_f\))
+### 5. Characteristic Impedance of the matching strip ($Z_f$)
 The microstrip matching strip width is calculated to match the standard **50 Ω** impedance:
 
 $$
@@ -85,7 +85,7 @@ This ensures **minimum reflection** at the feeding point.
 ### 6. Ground Plane Dimensions
 To minimize edge diffraction effects, the ground plane should be at least **twice the size** of the patch, in our case:
 $$
-W_g = 2W,\quad L_g = 3L
+W_g = 2W,L_g = 3L
 $$
 
 
