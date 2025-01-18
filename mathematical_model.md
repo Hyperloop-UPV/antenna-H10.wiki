@@ -84,9 +84,11 @@ This ensures **minimum reflection** at the feeding point.
 
 ### 6. Ground Plane Dimensions
 To minimize edge diffraction effects, the ground plane should be at least **twice the size** of the patch, in our case:
+
 $$
-W_g = 2W,L_g = 3L
+W_g = 2W,\ L_g = 3L
 $$
+
 
 
 ---
