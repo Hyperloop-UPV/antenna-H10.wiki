@@ -127,10 +127,10 @@ For example, we could change the patch length and width to get the S-Parameter t
 <p align="center">
     <div class="row">
         <div class="column">
-            <img width="50%" src="https://github.com/HyperloopUPV-H8/antenna-H10/wiki/img/optimizer_parameters.png">
+            <img width="49%" src="https://github.com/HyperloopUPV-H8/antenna-H10/wiki/img/optimizer_parameters.png">
         </div>
         <div class="column">
-            <img width="50%" src="https://github.com/HyperloopUPV-H8/antenna-H10/wiki/img/optimizer_goal.png">
+            <img width="49%" src="https://github.com/HyperloopUPV-H8/antenna-H10/wiki/img/optimizer_goal.png">
         </div>
     </div> 
 </p>
