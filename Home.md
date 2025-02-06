@@ -1,8 +1,8 @@
 Welcome to the antenna-H10 wiki!
 
-- [[mathematical-model|Mathematical model]]
+- [[Mathematical model|mathematical-model]]
 - Versions
-	- [[v0|v0 - First design]]
-	- [[v3|v3 - First prototype]]
+	- [[v0 - First design|v0]]
+	- [[v3 - First prototype|v3]]
 - Tutorials
-	- [[cst-tutorial|CST Tutorial]]
+	- [[CST Tutorial|cst-tutorial]]
