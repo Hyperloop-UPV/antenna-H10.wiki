@@ -13,13 +13,13 @@ Our antenna shows an almost constant impedance across different frequencies, bei
     <img width="100%" src="https://github.com/HyperloopUPV-H8/antenna-H10/wiki/img/results/s-parameter.png">
 </p>
 
-The S$\scriptstyle 11$ parameter shows really good results, with the key points being:
+The S-11 parameter shows really good results, with the key points being:
 Centre frequency (5.775 GHz): -46.57 dB
 Points of -10 dB: 5.728 GHz $\Leftrightarrow$ 5.820 GHz
 
 A value of -46.57 dB shows excellent impedance matching, as it means that 99.98% of power is delivered to the antenna, so there is virtually no reflection.
 
-The points of -10 dB give us a bandwidth of 92 MHz, more than enough to cover the 155 Wifi band (80 MHz). Also, these points are nearly symmetric around 5.775 GHz, confirming the antenna is well centered
+The points of -10 dB give us a bandwidth of 92 MHz, more than enough to cover the 155 Wifi band (80 MHz). Also, these points are nearly symmetric around 5.775 GHz, confirming the antenna is well centered.
 
 ## 3. Directivity
 <p align="center">
